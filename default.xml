@@ -1,311 +1,1237 @@
 <playlist version="4">
-  <alias color="0" group="28000" list="KC Metro TGs" name="SERVICE CONTROL MGMT">
-    <id type="talkgroup" protocol="APCO25" value="28000"/>
+  <alias color="0" group="SEATTLE PD" name="WEST DISP" list="PSERN" iconName="Police">
+    <id type="priority" priority="1"/>
+    <id type="talkgroup" value="203" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28001" list="KC Metro TGs" name="BUS BROADCAST DEFAULT">
-    <id type="talkgroup" protocol="APCO25" value="28001"/>
+  <alias color="0" group="SOUND TRANSIT" name="ADMIN" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3747" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28002" list="KC Metro TGs" name="FB ANNOUNCEMENT DEFAULT">
-    <id type="talkgroup" protocol="APCO25" value="28002"/>
+  <alias color="0" group="SOUND TRANSIT" name="COML" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3751" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28003" list="KC Metro TGs" name="TRANS COORD 1">
-    <id type="talkgroup" protocol="APCO25" value="28003"/>
+  <alias color="0" group="SOUND TRANSIT" name="DSTT OPS" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3757" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28004" list="KC Metro TGs" name="TRANS COORD 2">
-    <id type="talkgroup" protocol="APCO25" value="28004"/>
+  <alias color="0" group="SOUND TRANSIT" name="EVENT" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3746" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28005" list="KC Metro TGs" name="TRANS COORD 3">
-    <id type="talkgroup" protocol="APCO25" value="28005"/>
+  <alias color="0" group="SOUND TRANSIT" name="FARE INSPECT" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3767" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28006" list="KC Metro TGs" name="TRANS COORD 4">
-    <id type="talkgroup" protocol="APCO25" value="28006"/>
+  <alias color="0" group="SOUND TRANSIT" name="FAST INCIDENT RESP" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3748" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28007" list="KC Metro TGs" name="TRANS COORD 5">
-    <id type="talkgroup" protocol="APCO25" value="28007"/>
+  <alias color="0" group="SOUND TRANSIT" name="TRANSIT PD 1" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="1497" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28008" list="KC Metro TGs" name="TRANS COORD 6">
-    <id type="talkgroup" protocol="APCO25" value="28008"/>
+  <alias color="0" group="SOUND TRANSIT" name="F8" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="1503" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28009" list="KC Metro TGs" name="TRANS COORD 7">
-    <id type="talkgroup" protocol="APCO25" value="28009"/>
+  <alias color="0" group="SOUND TRANSIT" name="OPS 1 SOUTH" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3753" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28010" list="KC Metro TGs" name="TRANS COORD 8">
-    <id type="talkgroup" protocol="APCO25" value="28010"/>
+  <alias color="0" group="SOUND TRANSIT" name="OPS 2 EAST" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3755" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28011" list="KC Metro TGs" name="TRANS COORD 9">
-    <id type="talkgroup" protocol="APCO25" value="28011"/>
+  <alias color="0" group="SOUND TRANSIT" name="OPS 3 CENTRAL" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3754" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28012" list="KC Metro TGs" name="TRANS COORD 10">
-    <id type="talkgroup" protocol="APCO25" value="28012"/>
+  <alias color="0" group="SOUND TRANSIT" name="OPS 4 NORTH" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3756" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28013" list="KC Metro TGs" name="TRANS COORD 11">
-    <id type="talkgroup" protocol="APCO25" value="28013"/>
+  <alias color="0" group="SOUND TRANSIT" name="MAINTENANCE 1" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3761" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28014" list="KC Metro TGs" name="TRANS COORD FB 1">
-    <id type="talkgroup" protocol="APCO25" value="28014"/>
+  <alias color="0" group="SOUND TRANSIT" name="MAINTENANCE 2" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3763" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28015" list="KC Metro TGs" name="TRANS COORD FB 2">
-    <id type="talkgroup" protocol="APCO25" value="28015"/>
+  <alias color="0" group="SOUND TRANSIT" name="MAINTENANCE 3" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3764" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28016" list="KC Metro TGs" name="TRANS COORD FB 3">
-    <id type="talkgroup" protocol="APCO25" value="28016"/>
+  <alias color="0" group="SOUND TRANSIT" name="MAINTENANCE 4" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3762" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28017" list="KC Metro TGs" name="TRANS COORD FB 4">
-    <id type="talkgroup" protocol="APCO25" value="28017"/>
+  <alias color="0" group="SOUND TRANSIT" name="SEC PATROLS" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3750" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28018" list="KC Metro TGs" name="TRANS COORD FB 5">
-    <id type="talkgroup" protocol="APCO25" value="28018"/>
+  <alias color="0" group="SOUND TRANSIT" name="SAFETY" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3752" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28019" list="KC Metro TGs" name="TRANS COORD FB 6">
-    <id type="talkgroup" protocol="APCO25" value="28019"/>
+  <alias color="0" group="SOUND TRANSIT" name="SECURITY" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3745" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28020" list="KC Metro TGs" name="TRANS COORD FB 7">
-    <id type="talkgroup" protocol="APCO25" value="28020"/>
+  <alias color="0" group="SOUND TRANSIT" name="TUNNEL SEC 1" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3769" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28021" list="KC Metro TGs" name="TRANS COORD FB 8">
-    <id type="talkgroup" protocol="APCO25" value="28021"/>
+  <alias color="0" group="SOUND TRANSIT" name="TUNNEL SEC 2" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3771" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28022" list="KC Metro TGs" name="TRANS COORD FB 9">
-    <id type="talkgroup" protocol="APCO25" value="28022"/>
+  <alias color="0" group="SOUND TRANSIT" name="SECURITY 3" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3777" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28023" list="KC Metro TGs" name="TRANS COORD FB 10">
-    <id type="talkgroup" protocol="APCO25" value="28023"/>
+  <alias color="0" group="SOUND TRANSIT" name="SECURITY 4" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3779" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28024" list="KC Metro TGs" name="TRANS COORD FB 11">
-    <id type="talkgroup" protocol="APCO25" value="28024"/>
+  <alias color="0" group="SOUND TRANSIT" name="SECURITY 5" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3780" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28025" list="KC Metro TGs" name="FIELD OPS">
-    <id type="talkgroup" protocol="APCO25" value="28025"/>
+  <alias color="-65536" group="SOUND TRANSIT" name="EMER BUTTON" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3773" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28026" list="KC Metro TGs" name="SERVICE QUAL - TAC 1">
-    <id type="talkgroup" protocol="APCO25" value="28026"/>
+  <alias color="0" group="SOUND TRANSIT" name="DSTT OPS" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3765" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28027" list="KC Metro TGs" name="SERVICE QUAL - TAC 2">
-    <id type="talkgroup" protocol="APCO25" value="28027"/>
+  <alias color="0" group="SOUND TRANSIT" name="TUNNEL OPS" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3749" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28028" list="KC Metro TGs" name="VEHICLE MAINT">
-    <id type="talkgroup" protocol="APCO25" value="28028"/>
+  <alias color="0" group="SOUND TRANSIT" name="YARD OPS CENTRAL" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3759" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28029" list="KC Metro TGs" name="POWER DIST 1">
-    <id type="talkgroup" protocol="APCO25" value="28029"/>
+  <alias color="0" group="SOUND TRANSIT" name="YARD OPS EAST" list="PSERN" iconName="Transport Bus">
+    <id type="talkgroup" value="3760" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28030" list="KC Metro TGs" name="POWER DIST 2">
-    <id type="talkgroup" protocol="APCO25" value="28030"/>
+  <alias color="0" group="UW" name="UW POLICE 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="577" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28031" list="KC Metro TGs" name="POWER DIST 3">
-    <id type="talkgroup" protocol="APCO25" value="28031"/>
+  <alias color="0" group="UW" name="UW POLICE TAC" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="579" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28032" list="KC Metro TGs" name="RADIO MAINT 1">
-    <id type="talkgroup" protocol="APCO25" value="28032"/>
+  <alias color="0" name="BLOCK LIST" list="PSERN">
+    <id type="priority" priority="-1"/>
+    <id type="talkgroupRange" protocol="APCO25" min="1" max="65535"/>
   </alias>
-  <alias color="0" group="28033" list="KC Metro TGs" name="FAC MAINT 1">
-    <id type="talkgroup" protocol="APCO25" value="28033"/>
+  <alias color="0" group="SEATTLE PD" name="WEST DISPATCH" list="SPD WEST ONLY" iconName="Police">
+    <id type="priority" priority="1"/>
+    <id type="talkgroup" value="203" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28034" list="KC Metro TGs" name="FAC MAINT 2">
-    <id type="talkgroup" protocol="APCO25" value="28034"/>
+  <alias color="0" name="BLOCK LIST" list="SPD WEST ONLY">
+    <id type="priority" priority="-1"/>
+    <id type="talkgroupRange" protocol="APCO25" min="1" max="65535"/>
   </alias>
-  <alias color="0" group="28035" list="KC Metro TGs" name="DSTT MAINT">
-    <id type="talkgroup" protocol="APCO25" value="28035"/>
+  <alias color="0" group="KC METRO" name="SERV CONTROL MGMT" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28000" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28036" list="KC Metro TGs" name="SAFETY">
-    <id type="talkgroup" protocol="APCO25" value="28036"/>
+  <alias color="0" group="KC METRO" name="BUS BROADCAST" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28001" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28037" list="KC Metro TGs" name="FACILITIES SEC">
-    <id type="talkgroup" protocol="APCO25" value="28037"/>
+  <alias color="0" group="KC METRO" name="FALLBK ANNOUNCMENT" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28002" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28038" list="KC Metro TGs" name="FAC SEC - TAC 1">
-    <id type="talkgroup" protocol="APCO25" value="28038"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28003" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28039" list="KC Metro TGs" name="BASE CARS">
-    <id type="talkgroup" protocol="APCO25" value="28039"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28004" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28040" list="KC Metro TGs" name="INCIDENT COMMAND">
-    <id type="talkgroup" protocol="APCO25" value="28040"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 3" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28005" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28041" list="KC Metro TGs" name="INCIDENT OPS">
-    <id type="talkgroup" protocol="APCO25" value="28041"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 4" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28006" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28042" list="KC Metro TGs" name="INCIDENT LOGISTICS">
-    <id type="talkgroup" protocol="APCO25" value="28042"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 5" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28007" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28043" list="KC Metro TGs" name="RADIO MAINT 2">
-    <id type="talkgroup" protocol="APCO25" value="28043"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 6" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28008" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28044" list="KC Metro TGs" name="RADIO MAINT 3">
-    <id type="talkgroup" protocol="APCO25" value="28044"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 7" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28009" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28045" list="KC Metro TGs" name="TEST TG 1">
-    <id type="talkgroup" protocol="APCO25" value="28045"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 8" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28010" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28046" list="KC Metro TGs" name="TEST TG 2">
-    <id type="talkgroup" protocol="APCO25" value="28046"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 9" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28011" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28047" list="KC Metro TGs" name="TEST TG 3">
-    <id type="talkgroup" protocol="APCO25" value="28047"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 10" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28012" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28048" list="KC Metro TGs" name="DSTT OPS">
-    <id type="talkgroup" protocol="APCO25" value="28048"/>
+  <alias color="0" group="KC METRO" name="COORDINATOR 11" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28013" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28049" list="KC Metro TGs" name="STREETCAR OPS">
-    <id type="talkgroup" protocol="APCO25" value="28049"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28014" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28050" list="KC Metro TGs" name="STREETCAR SUP">
-    <id type="talkgroup" protocol="APCO25" value="28050"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28015" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28051" list="KC Metro TGs" name="POWER FACILITIES">
-    <id type="talkgroup" protocol="APCO25" value="28051"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 3" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28016" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28052" list="KC Metro TGs" name="BUS FB MULTIGRP">
-    <id type="talkgroup" protocol="APCO25" value="28052"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 4" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28017" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28053" list="KC Metro TGs" name="EMER MULTIGRP">
-    <id type="talkgroup" protocol="APCO25" value="28053"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 5" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28018" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28054" list="KC Metro TGs" name="METRO LNK OPS 1">
-    <id type="talkgroup" protocol="APCO25" value="28054"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 6" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28019" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28055" list="KC Metro TGs" name="METRO LNK OPS 2">
-    <id type="talkgroup" protocol="APCO25" value="28055"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 7" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28020" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28056" list="KC Metro TGs" name="DSTT OPS">
-    <id type="talkgroup" protocol="APCO25" value="28056"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 8" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28021" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28057" list="KC Metro TGs" name="YARD OPS">
-    <id type="talkgroup" protocol="APCO25" value="28057"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 9" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28022" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28058" list="KC Metro TGs" name="MAINT 1">
-    <id type="talkgroup" protocol="APCO25" value="28058"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 10" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28023" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28059" list="KC Metro TGs" name="MAINT 2">
-    <id type="talkgroup" protocol="APCO25" value="28059"/>
+  <alias color="0" group="KC METRO" name="FALLBK COORD 11" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28024" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28060" list="KC Metro TGs" name="DSTT MAINT">
-    <id type="talkgroup" protocol="APCO25" value="28060"/>
+  <alias color="0" group="KC METRO" name="FIELD OPS" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28025" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28061" list="KC Metro TGs" name="FARE INSPECTION">
-    <id type="talkgroup" protocol="APCO25" value="28061"/>
+  <alias color="0" group="KC METRO" name="SERV QUALITY 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28026" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28062" list="KC Metro TGs" name="SECURITY 1">
-    <id type="talkgroup" protocol="APCO25" value="28062"/>
+  <alias color="0" group="KC METRO" name="SERV QUALITY 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28027" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28063" list="KC Metro TGs" name="SECURITY 2">
-    <id type="talkgroup" protocol="APCO25" value="28063"/>
+  <alias color="0" group="KC METRO" name="VEHICLE MAINT" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28028" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="28064" list="KC Metro TGs" name="SND TRANS MULTIGRP">
-    <id type="talkgroup" protocol="APCO25" value="28064"/>
+  <alias color="0" group="KC METRO" name="POWER DIST 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28029" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 1" list="WA State Patrol TG" name="CAR 1">
-    <id type="talkgroup" protocol="APCO25" value="59101"/>
+  <alias color="0" group="KC METRO" name="POWER DIST 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28030" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 1" list="WA State Patrol TG" name="CAR 2">
-    <id type="talkgroup" protocol="APCO25" value="59102"/>
+  <alias color="0" group="KC METRO" name="POWER DIST 3" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28031" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 1" list="WA State Patrol TG" name="CAR 3">
-    <id type="talkgroup" protocol="APCO25" value="59103"/>
+  <alias color="0" group="KC METRO" name="RADIO MAINT 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28032" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 1" list="WA State Patrol TG" name="OLYMPIA AREA">
-    <id type="talkgroup" protocol="APCO25" value="59108"/>
+  <alias color="0" group="KC METRO" name="FAC MAINT 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28033" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 1" list="WA State Patrol TG" name="EAST PIERCE">
-    <id type="talkgroup" protocol="APCO25" value="59109"/>
+  <alias color="0" group="KC METRO" name="FAC MAINT 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28034" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 1" list="WA State Patrol TG" name="WEST PIERCE">
-    <id type="talkgroup" protocol="APCO25" value="59110"/>
+  <alias color="0" group="KC METRO" name="DSTT MAINT" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28035" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 1" list="WA State Patrol TG" name="WSP ACADEMY">
-    <id type="talkgroup" protocol="APCO25" value="59950"/>
+  <alias color="0" group="KC METRO" name="SAFETY" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28036" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 2" list="WA State Patrol TG" name="CAR 1">
-    <id type="talkgroup" protocol="APCO25" value="59201"/>
+  <alias color="0" group="KC METRO" name="FACIL SEC" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28037" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 2" list="WA State Patrol TG" name="CAR 2 SEATTLE">
-    <id type="talkgroup" protocol="APCO25" value="59202"/>
+  <alias color="0" group="KC METRO" name="FACIL SEC TAC 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28038" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 2" list="WA State Patrol TG" name="CAR 3">
-    <id type="talkgroup" protocol="APCO25" value="59203"/>
+  <alias color="0" group="KC METRO" name="BASE CARS" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28039" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 2" list="WA State Patrol TG" name="SEATTLE METRO DISP">
-    <id type="talkgroup" protocol="APCO25" value="59208"/>
+  <alias color="0" group="KC METRO" name="INCIDENT CMD" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28040" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 2" list="WA State Patrol TG" name="SEATTLE N KING DISP">
-    <id type="talkgroup" protocol="APCO25" value="59209"/>
+  <alias color="0" group="KC METRO" name="INCIDENT OPS" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28041" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 2" list="WA State Patrol TG" name="SOUTH KING DISP">
-    <id type="talkgroup" protocol="APCO25" value="59210"/>
+  <alias color="0" group="KC METRO" name="INCIDENT LOG" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28042" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 2" list="WA State Patrol TG" name="KING DISPATCH">
-    <id type="talkgroup" protocol="APCO25" value="59211"/>
+  <alias color="0" group="KC METRO" name="RADIO MAINT 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28043" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="DIST 2" list="WA State Patrol TG" name="DIST 2 AREA">
-    <id type="talkgroup" protocol="APCO25" value="59212"/>
+  <alias color="0" group="KC METRO" name="RADIO MAINT 3" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28044" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="PORT POLICE" list="Port of Seattle" name="PD DISPATCH">
-    <id type="talkgroup" protocol="APCO25" value="61001"/>
+  <alias color="0" group="KC METRO" name="TEST TG 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28045" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="PORT FIRE" list="Port of Seattle" name="PORT FD 1">
-    <id type="talkgroup" protocol="APCO25" value="61102"/>
+  <alias color="0" group="KC METRO" name="TEST TG 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28046" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="PORT FIRE" list="Port of Seattle" name="PORT FD 2">
-    <id type="talkgroup" protocol="APCO25" value="61103"/>
+  <alias color="0" group="KC METRO" name="TEST TG 3" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28047" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="PORT FIRE" list="Port of Seattle" name="FD DISPATCH">
-    <id type="talkgroup" protocol="APCO25" value="61104"/>
+  <alias color="0" group="KC METRO" name="DSTT OPS" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28048" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="PORT SERVICES" list="Port of Seattle" name="MAINTENANCE SERVICES">
-    <id type="talkgroup" protocol="APCO25" value="61201"/>
+  <alias color="0" group="KC METRO" name="STREET CAR OPS" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28049" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="PORT SERVICES" list="Port of Seattle" name="MAINTENANCE ADMIN">
-    <id type="talkgroup" protocol="APCO25" value="61209"/>
+  <alias color="0" group="KC METRO" name="STREET CAR SUPER" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28050" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="PORT SERVICES" list="Port of Seattle" name="AUTO SHOP">
-    <id type="talkgroup" protocol="APCO25" value="61601"/>
+  <alias color="0" group="KC METRO" name="POWER / FAC" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28051" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="PORT SERVICES" list="Port of Seattle" name="FISHERMAN'S TERMINAL">
-    <id type="talkgroup" protocol="APCO25" value="61609"/>
+  <alias color="0" group="KC METRO" name="BUS FALLBK" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28052" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 1">
-    <id type="talkgroup" protocol="APCO25" value="50001"/>
+  <alias color="0" group="KC METRO" name="EMERGENCY" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28053" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 2">
-    <id type="talkgroup" protocol="APCO25" value="50002"/>
+  <alias color="0" group="KC METRO" name="METRO LINK 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28054" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 3">
-    <id type="talkgroup" protocol="APCO25" value="50003"/>
+  <alias color="0" group="KC METRO" name="METRO LINK 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28055" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 4">
-    <id type="talkgroup" protocol="APCO25" value="50004"/>
+  <alias color="0" group="KC METRO" name="DSTT OPS" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28056" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 5">
-    <id type="talkgroup" protocol="APCO25" value="50005"/>
+  <alias color="0" group="KC METRO" name="YARD OPS" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28057" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 6">
-    <id type="talkgroup" protocol="APCO25" value="50006"/>
+  <alias color="0" group="KC METRO" name="MAINT 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28058" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 7">
-    <id type="talkgroup" protocol="APCO25" value="50007"/>
+  <alias color="0" group="KC METRO" name="MAINT 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28059" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 8">
-    <id type="talkgroup" protocol="APCO25" value="50008"/>
+  <alias color="0" group="KC METRO" name="DSTT MAINT" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28060" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 9">
-    <id type="talkgroup" protocol="APCO25" value="50009"/>
+  <alias color="0" group="KC METRO" name="FARE INSP" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28061" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="RADIO TECH" list="PSERN" name="TECHNICIAN 10">
-    <id type="talkgroup" protocol="APCO25" value="50010"/>
+  <alias color="0" group="KC METRO" name="SECURITY 1" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28062" protocol="APCO25"/>
   </alias>
-  <alias color="0" group="SEATTLE PD" list="PSERN" name="SOUTH DISP">
-    <id type="talkgroup" protocol="APCO25" value="207"/>
+  <alias color="0" group="KC METRO" name="SECURITY 2" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28063" protocol="APCO25"/>
   </alias>
-  <channel_map name="New Channel Map"/>
-  <channel system="KC Metro Transit" enabled="false" site="001" order="1">
-    <alias_list_name>KC Metro TGs</alias_list_name>
+  <alias color="0" group="KC METRO" name="MULTIGROUP" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28064" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC METRO" name="DIST SUP ALLCALL" list="KC METRO" iconName="Transport Bus">
+    <id type="talkgroup" value="28074" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="BLOCK LIST" list="KC METRO">
+    <id type="priority" priority="-1"/>
+    <id type="talkgroupRange" protocol="APCO25" min="1" max="65535"/>
+  </alias>
+  <alias color="0" name="STREET CAR OPS" list="KC METRO STREECAR">
+    <id type="talkgroup" value="28049" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="STREET CAR SUP" list="KC METRO STREECAR">
+    <id type="talkgroup" value="28050" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="BLOCK LIST" list="KC METRO STREECAR">
+    <id type="priority" priority="-1"/>
+    <id type="talkgroupRange" protocol="APCO25" min="1" max="65535"/>
+  </alias>
+  <alias color="0" group="BOEING" name="RENTON SEC" list="BOEING">
+    <id type="talkgroup" value="523" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="JANITORIAL" list="BOEING">
+    <id type="talkgroup" value="555" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="CENTRAL" list="BOEING">
+    <id type="talkgroup" value="559" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="SECURITY" list="BOEING">
+    <id type="talkgroup" value="561" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="FIRE DISP" list="BOEING">
+    <id type="talkgroup" value="569" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="HVAC" list="BOEING">
+    <id type="talkgroup" value="1635" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="MAINTENANCE" list="BOEING">
+    <id type="talkgroup" value="1735" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="RENTON FAC MAINT" list="BOEING">
+    <id type="talkgroup" value="1759" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="FIRE TAC 1" list="BOEING">
+    <id type="talkgroup" value="1811" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="FIRE TAC 2" list="BOEING">
+    <id type="talkgroup" value="1841" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="FIRE TAC 3" list="BOEING">
+    <id type="talkgroup" value="1847" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="DISPATCH" list="BOEING">
+    <id type="talkgroup" value="2051" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="BUSES" list="BOEING">
+    <id type="talkgroup" value="2053" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="RESP TO DISP" list="BOEING">
+    <id type="talkgroup" value="2055" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="KENT FAC MAINT" list="BOEING">
+    <id type="talkgroup" value="2115" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="JANATORIAL" list="BOEING">
+    <id type="talkgroup" value="2195" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="BOEING" name="ALARMS" list="BOEING">
+    <id type="talkgroup" value="2200" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="AIRLIFT NW" name="UW DISPATCH" list="WA DOT" iconName="Ambulance">
+    <id type="talkgroup" value="60810" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="AIRLIFT NW" name="DISPATCH" list="WA DOT" iconName="Ambulance">
+    <id type="talkgroup" value="60812" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="AIRLIFT NW" name="AIRLIFT NW" list="WA DOT" iconName="Ambulance">
+    <id type="talkgroup" value="60815" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="AIRLIFT NW" name="DVNPORT DISP" list="WA DOT" iconName="Ambulance">
+    <id type="talkgroup" value="60818" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA FERRIES" name="OPS 1" list="WA DOT">
+    <id type="talkgroup" value="60850" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA FERRIES" name="OPS 2" list="WA DOT">
+    <id type="talkgroup" value="60851" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA STATE PATROL" name="CAR 1" list="WA STATE PATROL" iconName="Police">
+    <id type="talkgroup" value="59201" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA STATE PATROL" name="CAR 2 NORTH" list="WA STATE PATROL" iconName="Police">
+    <id type="talkgroup" value="59202" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA STATE PATROL" name="CAR 2 SOUTH" list="WA STATE PATROL" iconName="Police">
+    <id type="talkgroup" value="59203" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA STATE PATROL" name="SEA METRO" list="WA STATE PATROL" iconName="Police">
+    <id type="talkgroup" value="59208" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA STATE PATROL" name="NORTH KC" list="WA STATE PATROL" iconName="Police">
+    <id type="talkgroup" value="59209" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA STATE PATROL" name="SOUTH KC DISP" list="WA STATE PATROL" iconName="Police">
+    <id type="talkgroup" value="59210" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA STATE PATROL" name="KC DISP" list="WA STATE PATROL" iconName="Police">
+    <id type="talkgroup" value="59211" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="WA STATE PATROL" name="D2 AREA" list="WA STATE PATROL" iconName="Police">
+    <id type="talkgroup" value="59212" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="SEA PUB SCHOOLS" list="FLEETNET 1">
+    <id type="talkgroup" value="9600" protocol="NXDN"/>
+  </alias>
+  <alias color="0" name="AUDIO TEST" list="PNW DIGITAL">
+    <id type="talkgroup" value="9999" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="CASCADES" list="PNW DIGITAL">
+    <id type="talkgroup" value="3191" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="LOCAL" list="PNW DIGITAL">
+    <id type="talkgroup" value="3181" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="METRO" list="PNW DIGITAL">
+    <id type="talkgroup" value="3166" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="MONTANA" list="PNW DIGITAL">
+    <id type="talkgroup" value="3130" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="OREGON" list="PNW DIGITAL">
+    <id type="talkgroup" value="3141" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="PARROT" list="PNW DIGITAL">
+    <id type="talkgroup" value="9998" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="PNW 1" list="PNW DIGITAL">
+    <id type="talkgroup" value="3187" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="PNW 2" list="PNW DIGITAL">
+    <id type="talkgroup" value="103187" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="PNW REGIONAL" list="PNW DIGITAL">
+    <id type="talkgroup" value="31771" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="TAC 1" list="PNW DIGITAL">
+    <id type="talkgroup" value="8951" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="TAC 2" list="PNW DIGITAL">
+    <id type="talkgroup" value="8952" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="TAC 3" list="PNW DIGITAL">
+    <id type="talkgroup" value="8953" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="USA" list="PNW DIGITAL">
+    <id type="talkgroup" value="1776" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="UTAH" list="PNW DIGITAL">
+    <id type="talkgroup" value="3149" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="WASHINGTON 1" list="PNW DIGITAL">
+    <id type="talkgroup" value="3153" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="WASHINGTON 2" list="PNW DIGITAL">
+    <id type="talkgroup" value="103153" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="STADIUM OPS 1" list="LUMEN">
+    <id type="talkgroup" value="10" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="STADIUM SEC" list="LUMEN">
+    <id type="talkgroup" value="20" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="EVENT MGMT" list="LUMEN">
+    <id type="talkgroup" value="40" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="STADIUM OPS 2" list="LUMEN">
+    <id type="talkgroup" value="50" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="STADIUM OPS 3" list="LUMEN">
+    <id type="talkgroup" value="60" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="FACILITIES" list="LUMEN">
+    <id type="talkgroup" value="70" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="STADIUM OPS 4" list="LUMEN">
+    <id type="talkgroup" value="90" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="BLOCK LIST" list="LUMEN">
+    <id type="talkgroupRange" protocol="DMR" min="1" max="16777215"/>
+  </alias>
+  <alias color="0" group="DHS" name="COMMON" list="JIWN">
+    <id type="talkgroup" value="13359" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="DHS" name="CAR-TO-CAR" list="JIWN">
+    <id type="talkgroup" value="36403" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="COAST GUARD" name="MARINE OPS" list="JIWN">
+    <id type="talkgroup" value="13292" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="COAST GUARD" name="OPS 1" list="JIWN">
+    <id type="talkgroup" value="13391" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="ICE" name="ICE" list="JIWN">
+    <id type="talkgroupRange" protocol="APCO25" min="13290" max="13802"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="SECURITY" list="CONVENTION">
+    <id type="talkgroup" value="1" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="ELECTRIC" list="CONVENTION">
+    <id type="talkgroup" value="2" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="ENGINEERS" list="CONVENTION">
+    <id type="talkgroup" value="3" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="CARPENTERS" list="CONVENTION">
+    <id type="talkgroup" value="4" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="LANDSCAPING" list="CONVENTION">
+    <id type="talkgroup" value="5" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="EVENTS" list="CONVENTION">
+    <id type="talkgroup" value="6" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="ADMISSION" list="CONVENTION">
+    <id type="talkgroup" value="7" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="TRANSPORT" list="CONVENTION">
+    <id type="talkgroup" value="8" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="CUSTODIAL" list="CONVENTION">
+    <id type="talkgroup" value="9" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="SETUP OPS" list="CONVENTION">
+    <id type="talkgroup" value="10" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="AUDIO VISUAL" list="CONVENTION">
+    <id type="talkgroup" value="11" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="ELECTRICAL" list="CONVENTION">
+    <id type="talkgroup" value="12" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="PHONE" list="CONVENTION">
+    <id type="talkgroup" value="13" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="ADMIN" list="CONVENTION">
+    <id type="talkgroup" value="14" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="FOOD/BEV SETUP" list="CONVENTION">
+    <id type="talkgroup" value="15" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CONV CENTER" name="FOOD/BEV KITCHEN" list="CONVENTION">
+    <id type="talkgroup" value="16" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="SECURITY" list="DOPPLER">
+    <id type="talkgroup" value="201" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="MAINTENANCE" list="DOPPLER">
+    <id type="talkgroup" value="203" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="FIRE SUPPRESS" list="DOPPLER">
+    <id type="talkgroup" value="207" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="JANATORIAL" list="DOPPLER">
+    <id type="talkgroup" value="211" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="AMAZON AMB" list="DOPPLER">
+    <id type="talkgroup" value="212" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="ENGINEER" list="DOPPLER">
+    <id type="talkgroup" value="214" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="ALL CALL" list="DOPPLER">
+    <id type="talkgroup" value="216" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="ANNOUNCEMENTS" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="201" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="NORTH DISP" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="205" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="SOUTH DISP" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="207" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="EAST DISP" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="209" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TAC 4" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="221" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="EVENT 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="223" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TAC EAST" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="227" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="CENTER 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="241" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="COMMAND 4" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="249" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="COMMAND 5" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="251" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="NARC 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="257" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="NARC 3" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="259" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="NARC TASKFORCE" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="261" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="VICE 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="263" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="VICE 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="265" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="CRIM INV SRV 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="267" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="CRIM INV SRV 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="269" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="EMER RESP TEAM 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="271" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="EMER RESP TEAM 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="273" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="HOSTAGE 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="275" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="HOSTAGE 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="277" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="INTERNAL INV" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="279" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TRANING 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="281" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TRANING 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="283" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TRANING 3" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="285" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TRANING 4" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="287" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TRANING 5" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="289" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TRANING 6" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="291" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="COMMAND 6" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="299" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="MUNI COURT SEC" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="349" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TMO FIELD OPS" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1557" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="NARC" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="2801" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="VICE 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="2803" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="VICE 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="2805" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TAC 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="2811" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE PD" name="TAC 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="2813" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEA PUB SCHOOLS" name="NW SCHOOLS" list="PSERN" iconName="School Bus">
+    <id type="talkgroup" value="545" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEA PUB SCHOOLS" name="SCHOOL SEC" list="PSERN" iconName="School Bus">
+    <id type="talkgroup" value="547" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEA PUB SCHOOLS" name="N SCHOOLS" list="PSERN" iconName="School Bus">
+    <id type="talkgroup" value="549" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEA PUB SCHOOLS" name="S SCHOOLS" list="PSERN" iconName="School Bus">
+    <id type="talkgroup" value="551" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEA PUB SCHOOLS" name="SW SCHOOLS" list="PSERN" iconName="School Bus">
+    <id type="talkgroup" value="553" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="MAYDAY TAC" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="119" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="RAPID INV TEAM" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="121" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="EMERGENCY" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="133" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="ALARM CENT" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="137" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="AIRLIFT NW" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="139" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="OPS" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="155" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="CLIMATE PLDG EMS" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="181" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="FIREGUARD" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="185" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="MARSHALL" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="189" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="FIRE SERVICES" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="191" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="EVENT 14" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="193" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE FIRE" name="EVENT 15" list="PSERN" iconName="Fire Truck">
+    <id type="talkgroup" value="195" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="SEA CENTER 1" list="PSERN">
+    <id type="talkgroup" value="303" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="SEA CENTER 2" list="PSERN">
+    <id type="talkgroup" value="305" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="SEA CENTER 3" list="PSERN">
+    <id type="talkgroup" value="307" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="SEA CENTER 4" list="PSERN">
+    <id type="talkgroup" value="309" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="SEA CENTER 5" list="PSERN">
+    <id type="talkgroup" value="311" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="SEA CENTER 6" list="PSERN">
+    <id type="talkgroup" value="313" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="PUB UTIL" list="PSERN">
+    <id type="talkgroup" value="399" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="WATERSHED" list="PSERN">
+    <id type="talkgroup" value="403" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="WATER / SEWER" list="PSERN">
+    <id type="talkgroup" value="405" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="WATER 4" list="PSERN">
+    <id type="talkgroup" value="409" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="WATER / SEWER" list="PSERN">
+    <id type="talkgroup" value="443" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="DOT DISP" list="PSERN">
+    <id type="talkgroup" value="445" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SEATTLE CITY" name="ENGINEERING" list="PSERN">
+    <id type="talkgroup" value="449" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="N DISP" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1447" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="SE DISP" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1451" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="SW DISP" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1455" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="NW DISP" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1459" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="TAC 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1469" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="TAC 8" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1473" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="TAC 9" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1475" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="TAC 16" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1663" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="TAC 18" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1693" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="TAC 20" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1883" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="TAC 22" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="2239" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="TAC 30" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1709" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="JAIL OPS 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1527" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="COURT SEC 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1445" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KC SHERIFF" name="COURT SEC 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1443" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EASTSIDE PD 4" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1361" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EASTSIDE PD 3" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1363" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EASTSIDE PD 2" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1365" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EASTSIDE PD 1" list="PSERN" iconName="Police">
+    <id type="talkgroup" value="1367" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="RADIO SHOP 2" list="PSERN">
+    <id type="talkgroup" value="1401" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="RADIO SHOP 1" list="PSERN">
+    <id type="talkgroup" value="1409" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EOC OPS" list="PSERN">
+    <id type="talkgroup" value="1421" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EMER OPS MGMT" list="PSERN">
+    <id type="talkgroup" value="1423" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EMER OPS ZONE 1" list="PSERN">
+    <id type="talkgroup" value="1429" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EMER OPS ZONE 3" list="PSERN">
+    <id type="talkgroup" value="1431" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EVENT 1" list="PSERN">
+    <id type="talkgroup" value="1479" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EVENT 3 RADIO SHOP" list="PSERN">
+    <id type="talkgroup" value="1483" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="EVENT 5" list="PSERN">
+    <id type="talkgroup" value="1487" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="AMR DISP" list="PSERN">
+    <id type="talkgroup" value="1519" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="BOEING FLD ADMIN" list="PSERN">
+    <id type="talkgroup" value="1607" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="SOLID WASTE 1" list="PSERN">
+    <id type="talkgroup" value="1677" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="WASTE TREATMENT" list="PSERN">
+    <id type="talkgroup" value="1681" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="WATER DIST 20" list="PSERN">
+    <id type="talkgroup" value="2101" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="HIGHLINE WATER DIST" list="PSERN">
+    <id type="talkgroup" value="2103" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="SOOS CREEK WATER DIST" list="PSERN">
+    <id type="talkgroup" value="2611" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="WATER DIST 111" list="PSERN">
+    <id type="talkgroup" value="2613" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="CEDAR RIV WATER DIST" list="PSERN">
+    <id type="talkgroup" value="2615" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="COVINGTON WATER DIST" list="PSERN">
+    <id type="talkgroup" value="2617" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="PUB HEALTH 3" list="PSERN">
+    <id type="talkgroup" value="3873" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="PUB HEALTH 2" list="PSERN">
+    <id type="talkgroup" value="3875" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="PUB HEALTH 1" list="PSERN">
+    <id type="talkgroup" value="3877" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="PUB HEALTH COMMON" list="PSERN">
+    <id type="talkgroup" value="3879" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="INTEROP 9" list="PSERN">
+    <id type="talkgroup" value="3901" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="INTEROP 15" list="PSERN">
+    <id type="talkgroup" value="3909" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="INTEROP 14" list="PSERN">
+    <id type="talkgroup" value="3921" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="LERN" list="PSERN">
+    <id type="talkgroup" value="3929" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="MARS" list="PSERN">
+    <id type="talkgroup" value="3931" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="ALL GOVERNMENT" list="PSERN">
+    <id type="talkgroup" value="3945" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="INCIDENT MGMT" list="PSERN">
+    <id type="talkgroup" value="3969" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="INTEROP 2" list="PSERN">
+    <id type="talkgroup" value="3971" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KING COUNTY" name="INTEROP 3" list="PSERN">
+    <id type="talkgroup" value="3973" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="KENT" name="SCHOOL SEC" list="PSERN">
+    <id type="talkgroup" value="2733" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="MULTICARE AUBURN" list="PSERN">
+    <id type="talkgroup" value="3803" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="CHILDRENS" list="PSERN">
+    <id type="talkgroup" value="3805" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="EVERGREEN" list="PSERN">
+    <id type="talkgroup" value="3809" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="UNKNOWN" list="PSERN">
+    <id type="talkgroup" value="3811" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="HARBORVIEW MED CENT" list="PSERN">
+    <id type="talkgroup" value="3815" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="ST ANNE BURIEN" list="PSERN">
+    <id type="talkgroup" value="3817" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="UWMC NORTHWEST" list="PSERN">
+    <id type="talkgroup" value="3819" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="OVERLAKE BELLEVUE" list="PSERN">
+    <id type="talkgroup" value="3821" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="SNOQUALMIE VLY" list="PSERN">
+    <id type="talkgroup" value="3827" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="ST FRAN FED WAY" list="PSERN">
+    <id type="talkgroup" value="3829" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="SWEDISH BALLARD" list="PSERN">
+    <id type="talkgroup" value="3831" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="SWEDISH SEA" list="PSERN">
+    <id type="talkgroup" value="3833" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="UW MED CENTER" list="PSERN">
+    <id type="talkgroup" value="3835" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="VA SEATTLE" list="PSERN">
+    <id type="talkgroup" value="3837" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="VLY MED RENTON" list="PSERN">
+    <id type="talkgroup" value="3839" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="VIR MASON SEATTLE" list="PSERN">
+    <id type="talkgroup" value="3841" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="HOSP COMMON" list="PSERN">
+    <id type="talkgroup" value="3855" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="HOSPITALS" name="HELI DOCTOR" list="PSERN">
+    <id type="talkgroup" value="3863" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 1" list="PSERN">
+    <id type="talkgroup" value="50001" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 2" list="PSERN">
+    <id type="talkgroup" value="50002" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 3" list="PSERN">
+    <id type="talkgroup" value="50003" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 4" list="PSERN">
+    <id type="talkgroup" value="50004" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 5" list="PSERN">
+    <id type="talkgroup" value="50005" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 6" list="PSERN">
+    <id type="talkgroup" value="50006" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 7" list="PSERN">
+    <id type="talkgroup" value="50007" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 8" list="PSERN">
+    <id type="talkgroup" value="50008" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 9" list="PSERN">
+    <id type="talkgroup" value="50009" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="RADIO TECH" name="TECH 10" list="PSERN">
+    <id type="talkgroup" value="50010" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="ENUMCLAW" name="PD DISP" list="PSERN">
+    <id type="talkgroup" value="1863" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="ENUMCLAW" name="FIRE DISP" list="PSERN">
+    <id type="talkgroup" value="2003" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="ENUMCLAW" name="FIRE TAC" list="PSERN">
+    <id type="talkgroup" value="2005" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="EASTSIDE AGENCIES" name="NARC TASK FORCE 1" list="PSERN">
+    <id type="talkgroup" value="1369" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="CHILDRENS HOSP" name="SECURITY" list="CHILDRENS">
+    <id type="talkgroup" value="137" protocol="DMR"/>
+  </alias>
+  <alias color="0" group="CHILDRENS HOSP" name="ENGINEERING" list="CHILDRENS">
+    <id type="talkgroup" value="139" protocol="DMR"/>
+  </alias>
+  <alias color="0" name="SEA CENTER 1" list="SEATTLE CENTER">
+    <id type="talkgroup" value="303" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="SEA CENTER 2" list="SEATTLE CENTER">
+    <id type="talkgroup" value="305" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="SEA CENTER 3" list="SEATTLE CENTER">
+    <id type="talkgroup" value="307" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="SEA CENTER 4" list="SEATTLE CENTER">
+    <id type="talkgroup" value="309" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="SEA CENTER 5" list="SEATTLE CENTER">
+    <id type="talkgroup" value="311" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="SEA CENTER 6" list="SEATTLE CENTER">
+    <id type="talkgroup" value="313" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="BLOCK LIST" list="SEATTLE CENTER">
+    <id type="priority" priority="-1"/>
+    <id type="talkgroupRange" protocol="APCO25" min="1" max="65535"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="ADMIN" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3747" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="COML" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3751" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="DSTT OPS" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3757" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="EVENT" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3746" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="FARE INSP" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3767" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="FAST INCIDENT RESP" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3748" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="METRO POLICE" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="1497" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="METRO TRANS F8" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="1503" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="OPS 1 SOUTH" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3753" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="OPS 2 EAST" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3755" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="OPS 3 CENTRAL" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3754" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="OPS 4 NORTH" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3756" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="MAINTENANCE 1" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3761" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="MAINTENANCE 2" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3763" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="MAINTENANCE 3" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3764" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="MAINTENANCE 4" list="SOUND TRANSIT" iconName="Transport Bus">
+    <id type="talkgroup" value="3762" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="SEC PATROLS" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3750" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="SAFETY" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3752" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="SECURITY" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3745" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="TUNNEL SEC 1" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3769" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="TUNNEL SEC 2" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3771" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="SECURITY 3" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3777" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="SECURITY 4" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3779" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="SECURITY 5" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3780" protocol="APCO25"/>
+  </alias>
+  <alias color="-6750208" group="SOUND TRANSIT" name="EMER BUTTON" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3773" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="DSTT OPS FACILITIES" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3765" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="TUNNEL OPS" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3749" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="YARD OPS 1" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3759" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="SOUND TRANSIT" name="YARD OPS 2" list="SOUND TRANSIT">
+    <id type="talkgroup" value="3760" protocol="APCO25"/>
+  </alias>
+  <alias color="0" name="BLOCK LIST" list="SOUND TRANSIT">
+    <id type="priority" priority="-1"/>
+    <id type="talkgroupRange" protocol="APCO25" min="1" max="65535"/>
+  </alias>
+  <alias color="0" group="PORT OF SEATTLE" name="PORT POLICE" list="PORT OF SEATTLE" iconName="Police">
+    <id type="talkgroup" value="61001" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="PORT OF SEATTLE" name="PORT FIRE 1" list="PORT OF SEATTLE" iconName="Fire Truck">
+    <id type="talkgroup" value="61102" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="PORT OF SEATTLE" name="PORT FIRE 2" list="PORT OF SEATTLE" iconName="Fire Truck">
+    <id type="talkgroup" value="61103" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="PORT OF SEATTLE" name="PORT FIRE DISP" list="PORT OF SEATTLE" iconName="Fire Truck">
+    <id type="talkgroup" value="61104" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="PORT OF SEATTLE" name="PORT MAINT SERV" list="PORT OF SEATTLE">
+    <id type="talkgroup" value="61201" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="PORT OF SEATTLE" name="PORT MAINT ADMIN" list="PORT OF SEATTLE">
+    <id type="talkgroup" value="61209" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="PORT OF SEATTLE" name="PORT AUTO SHOP" list="PORT OF SEATTLE">
+    <id type="talkgroup" value="61601" protocol="APCO25"/>
+  </alias>
+  <alias color="0" group="PORT OF SEATTLE" name="FISHERMAN'S TERM" list="PORT OF SEATTLE">
+    <id type="talkgroup" value="61609" protocol="APCO25"/>
+  </alias>
+  <channel_map name="PUGET SND ENERGY">
+    <range size="12500" base="215756250" last="199" first="1"/>
+  </channel_map>
+  <channel system="PSERN" enabled="false" site="CORE" order="1">
+    <alias_list_name>PSERN</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="400" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>851887500</frequency>
+      <frequency>852862500</frequency>
+      <frequency>853825000</frequency>
+      <frequency>854287500</frequency>
+      <frequency>851137500</frequency>
+      <frequency>851187500</frequency>
+      <frequency>851487500</frequency>
+      <frequency>851637500</frequency>
+      <frequency>852162500</frequency>
+      <frequency>852212500</frequency>
+      <frequency>852412500</frequency>
+      <frequency>853525000</frequency>
+      <frequency>853775000</frequency>
+      <frequency>854112500</frequency>
+      <frequency>854187500</frequency>
+      <frequency>854412500</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns1="http://www.w3.org/2001/XMLSchema-instance" wstxns1:jmbeAGC="true" wstxns1:jmbeLegacyToneLevels="false" wstxns1:jmbeToneGain="1.0" wstxns1:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="SPD WEST DISP" name="SPD WEST ONLY" enabled="false" site="CORE" order="1">
+    <alias_list_name>SPD WEST ONLY</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="1000" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>851887500</frequency>
+      <frequency>852862500</frequency>
+      <frequency>853825000</frequency>
+      <frequency>854287500</frequency>
+      <frequency>851137500</frequency>
+      <frequency>851187500</frequency>
+      <frequency>851487500</frequency>
+      <frequency>851637500</frequency>
+      <frequency>852162500</frequency>
+      <frequency>852212500</frequency>
+      <frequency>852412500</frequency>
+      <frequency>853525000</frequency>
+      <frequency>853775000</frequency>
+      <frequency>854112500</frequency>
+      <frequency>854187500</frequency>
+      <frequency>854412500</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns2="http://www.w3.org/2001/XMLSchema-instance" wstxns2:jmbeAGC="true" wstxns2:jmbeLegacyToneLevels="false" wstxns2:jmbeToneGain="1.0" wstxns2:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="KC METRO TRANSIT" enabled="false" site="SIMULCAST" order="1">
+    <alias_list_name>KC METRO</alias_list_name>
     <event_log_configuration/>
     <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="400" source_type="TUNER_MULTIPLE_FREQUENCIES">
       <frequency>774381250</frequency>
       <frequency>774393750</frequency>
       <frequency>774631250</frequency>
-      <frequency>774643750</frequency>
+      <frequency>774643700</frequency>
       <frequency>769518750</frequency>
+      <frequency>769768750</frequency>
+      <frequency>770018700</frequency>
       <frequency>770018750</frequency>
       <frequency>770268750</frequency>
       <frequency>770506250</frequency>
@@ -314,11 +1240,85 @@
       <frequency>774143750</frequency>
     </source_configuration>
     <aux_decode_configuration/>
-    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" traffic_channel_pool_size="3" ignore_data_calls="true"/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns3="http://www.w3.org/2001/XMLSchema-instance" wstxns3:jmbeAGC="true" wstxns3:jmbeLegacyToneLevels="false" wstxns3:jmbeToneGain="1.0" wstxns3:jmbeNoiseGain="0.05"/>
     <record_configuration/>
   </channel>
-  <channel system="WA State Patrol" enabled="false" site="001" order="1" name="King Simulcast">
-    <alias_list_name>WA State Patrol TG</alias_list_name>
+  <channel system="KC METRO TRANSIT" name="STREET CAR ONLY" enabled="false" site="SIMULCAST" order="1">
+    <alias_list_name>KC METRO STREECAR</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="1000" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>774381250</frequency>
+      <frequency>774393750</frequency>
+      <frequency>774631250</frequency>
+      <frequency>774643700</frequency>
+      <frequency>769518750</frequency>
+      <frequency>769768750</frequency>
+      <frequency>770018700</frequency>
+      <frequency>770018750</frequency>
+      <frequency>770268750</frequency>
+      <frequency>770506250</frequency>
+      <frequency>770518750</frequency>
+      <frequency>774131250</frequency>
+      <frequency>774143750</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns4="http://www.w3.org/2001/XMLSchema-instance" wstxns4:jmbeAGC="true" wstxns4:jmbeLegacyToneLevels="false" wstxns4:jmbeToneGain="1.0" wstxns4:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="BOEING" enabled="false" site="GOLD MT" order="1">
+    <alias_list_name>BOEING</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="400" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>862562500</frequency>
+      <frequency>862862500</frequency>
+      <frequency>863312500</frequency>
+      <frequency>863762500</frequency>
+      <frequency>862287500</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns5="http://www.w3.org/2001/XMLSchema-instance" wstxns5:jmbeAGC="true" wstxns5:jmbeLegacyToneLevels="false" wstxns5:jmbeToneGain="1.0" wstxns5:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="PUGET SND ENERGY" enabled="false" order="1">
+    <alias_list_name>PUGET SND ENERGY</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="500" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>217768750</frequency>
+      <frequency>217781250</frequency>
+      <frequency>217793750</frequency>
+      <frequency>217806250</frequency>
+      <frequency>217818750</frequency>
+      <frequency>217831250</frequency>
+      <frequency>217843750</frequency>
+      <frequency>217856250</frequency>
+      <frequency>217868750</frequency>
+      <frequency>217881250</frequency>
+      <frequency>217893750</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigMPT1327" sync="NORMAL" call_timeout="45" traffic_channel_pool_size="20">
+      <channelMapName>PUGET SND ENERGY</channelMapName>
+    </decode_configuration>
+    <record_configuration/>
+  </channel>
+  <channel system="WA DOT" enabled="false" site="KC SIMULCAST" order="1">
+    <alias_list_name>WA DOT</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="400" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>769356250</frequency>
+      <frequency>770043750</frequency>
+      <frequency>771031250</frequency>
+      <frequency>769606250</frequency>
+      <frequency>770543750</frequency>
+      <frequency>773156250</frequency>
+      <frequency>773406250</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns6="http://www.w3.org/2001/XMLSchema-instance" wstxns6:jmbeAGC="true" wstxns6:jmbeLegacyToneLevels="false" wstxns6:jmbeToneGain="1.0" wstxns6:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="WA STATE PATROL" enabled="false" site="KC SIMULCAST" order="1">
+    <alias_list_name>WA STATE PATROL</alias_list_name>
     <event_log_configuration/>
     <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="400" source_type="TUNER_MULTIPLE_FREQUENCIES">
       <frequency>774031250</frequency>
@@ -329,40 +1329,229 @@
       <frequency>774781250</frequency>
     </source_configuration>
     <aux_decode_configuration/>
-    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" traffic_channel_pool_size="3" ignore_data_calls="true"/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns7="http://www.w3.org/2001/XMLSchema-instance" wstxns7:jmbeAGC="true" wstxns7:jmbeLegacyToneLevels="false" wstxns7:jmbeToneGain="1.0" wstxns7:jmbeNoiseGain="0.05"/>
     <record_configuration/>
   </channel>
-  <channel system="Port of Seattle" enabled="false" site="010" order="1" name="Seattle">
-    <alias_list_name>Port of Seattle</alias_list_name>
+  <channel system="FLEETNET / SILKE" enabled="false" site="COLUMBIA" order="1">
+    <alias_list_name>FLEETNET 1</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="200" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>454250000</frequency>
+      <frequency>452331250</frequency>
+      <frequency>460975000</frequency>
+      <frequency>463318750</frequency>
+      <frequency>464043750</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigNXDN" charset="UTF8" mode="M4800" ignore_data_calls="true" ignore_encrypted_calls="false" traffic_channel_pool_size="20" xmlns:wstxns8="http://www.w3.org/2001/XMLSchema-instance" wstxns8:jmbeAGC="true" wstxns8:jmbeLegacyToneLevels="false" wstxns8:jmbeToneGain="1.0" wstxns8:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="PNW DIGITAL" enabled="false" site="CAP HILL" order="1">
+    <alias_list_name>PNW DIGITAL</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTuner" frequency="442025000" source_type="TUNER"/>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigDMR" ignore_data_calls="true" ignore_crc="false" use_compressed_talkgroups="false" traffic_channel_pool_size="20" xmlns:wstxns9="http://www.w3.org/2001/XMLSchema-instance" wstxns9:jmbeAGC="true" wstxns9:jmbeLegacyToneLevels="false" wstxns9:jmbeToneGain="1.0" wstxns9:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="LUMEN FIELD" enabled="false" order="1">
+    <alias_list_name>LUMEN</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="200" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>451875000</frequency>
+      <frequency>452175000</frequency>
+      <frequency>451450000</frequency>
+      <frequency>452975000</frequency>
+      <frequency>451837500</frequency>
+      <frequency>452125000</frequency>
+      <frequency>452750000</frequency>
+      <frequency>461075000</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigDMR" ignore_data_calls="true" ignore_crc="false" use_compressed_talkgroups="false" traffic_channel_pool_size="20" xmlns:wstxns10="http://www.w3.org/2001/XMLSchema-instance" wstxns10:jmbeAGC="true" wstxns10:jmbeLegacyToneLevels="false" wstxns10:jmbeToneGain="1.0" wstxns10:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="JIWN (FEDERAL)" enabled="false" site="SEATTLE SOUTH" order="1">
+    <alias_list_name>JIWN</alias_list_name>
     <event_log_configuration/>
     <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="400" source_type="TUNER_MULTIPLE_FREQUENCIES">
-      <frequency>851262500</frequency>
-      <frequency>851312500</frequency>
+      <frequency>167287500</frequency>
+      <frequency>167387500</frequency>
+      <frequency>167462500</frequency>
+      <frequency>167712500</frequency>
+      <frequency>168825000</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="false" traffic_channel_pool_size="20" xmlns:wstxns11="http://www.w3.org/2001/XMLSchema-instance" wstxns11:jmbeAGC="true" wstxns11:jmbeLegacyToneLevels="false" wstxns11:jmbeToneGain="1.0" wstxns11:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="CONVENTION" enabled="false" site="CONV CENTER MAIN" order="1">
+    <alias_list_name>CONVENTION</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="200" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>451350000</frequency>
+      <frequency>452262500</frequency>
+      <frequency>461387500</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigDMR" ignore_data_calls="true" ignore_crc="false" use_compressed_talkgroups="false" traffic_channel_pool_size="20" xmlns:wstxns12="http://www.w3.org/2001/XMLSchema-instance" wstxns12:jmbeAGC="true" wstxns12:jmbeLegacyToneLevels="false" wstxns12:jmbeToneGain="1.0" wstxns12:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="DOPPLER BUILDING" enabled="false" site="1" order="1">
+    <alias_list_name>DOPPLER</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="200" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>463375000</frequency>
+      <frequency>463887500</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigDMR" ignore_data_calls="true" ignore_crc="false" use_compressed_talkgroups="false" traffic_channel_pool_size="20" xmlns:wstxns13="http://www.w3.org/2001/XMLSchema-instance" wstxns13:jmbeAGC="true" wstxns13:jmbeLegacyToneLevels="false" wstxns13:jmbeToneGain="1.0" wstxns13:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="CHILDREN'S HOSP" name="" enabled="false" site="BUILDING CORE" order="1">
+    <alias_list_name>CHILDRENS</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="200" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>452725000</frequency>
+      <frequency>452975000</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigDMR" ignore_data_calls="true" ignore_crc="false" use_compressed_talkgroups="false" traffic_channel_pool_size="20" xmlns:wstxns14="http://www.w3.org/2001/XMLSchema-instance" wstxns14:jmbeAGC="true" wstxns14:jmbeLegacyToneLevels="false" wstxns14:jmbeToneGain="1.0" wstxns14:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="PROV RENTON" name="PROV RENTON" enabled="false" order="1">
+    <alias_list_name>PROV RENTON</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTuner" frequency="452350000" source_type="TUNER"/>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigDMR" ignore_data_calls="true" ignore_crc="false" use_compressed_talkgroups="false" traffic_channel_pool_size="20" xmlns:wstxns15="http://www.w3.org/2001/XMLSchema-instance" wstxns15:jmbeAGC="true" wstxns15:jmbeLegacyToneLevels="false" wstxns15:jmbeToneGain="1.0" wstxns15:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="PSERN" name="SEA CENTER" enabled="false" site="CORE" order="1">
+    <alias_list_name>SEATTLE CENTER</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="1000" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>851887500</frequency>
+      <frequency>852862500</frequency>
+      <frequency>853825000</frequency>
+      <frequency>854287500</frequency>
+      <frequency>851137500</frequency>
+      <frequency>851187500</frequency>
+      <frequency>851487500</frequency>
+      <frequency>851637500</frequency>
+      <frequency>852162500</frequency>
+      <frequency>852212500</frequency>
+      <frequency>852412500</frequency>
+      <frequency>853525000</frequency>
+      <frequency>853775000</frequency>
+      <frequency>854112500</frequency>
+      <frequency>854187500</frequency>
+      <frequency>854412500</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns16="http://www.w3.org/2001/XMLSchema-instance" wstxns16:jmbeAGC="true" wstxns16:jmbeLegacyToneLevels="false" wstxns16:jmbeToneGain="1.0" wstxns16:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="PSERN" name="SOUND TRANSIT" enabled="false" site="CORE" order="1">
+    <alias_list_name>SOUND TRANSIT</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="1000" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>851887500</frequency>
+      <frequency>852862500</frequency>
+      <frequency>853825000</frequency>
+      <frequency>854287500</frequency>
+      <frequency>851137500</frequency>
+      <frequency>851187500</frequency>
+      <frequency>851487500</frequency>
+      <frequency>851637500</frequency>
+      <frequency>852162500</frequency>
+      <frequency>852212500</frequency>
+      <frequency>852412500</frequency>
+      <frequency>853525000</frequency>
+      <frequency>853775000</frequency>
+      <frequency>854112500</frequency>
+      <frequency>854187500</frequency>
+      <frequency>854412500</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns17="http://www.w3.org/2001/XMLSchema-instance" wstxns17:jmbeAGC="true" wstxns17:jmbeLegacyToneLevels="false" wstxns17:jmbeToneGain="1.0" wstxns17:jmbeNoiseGain="0.05"/>
+    <record_configuration/>
+  </channel>
+  <channel system="PORT OF SEATTLE" enabled="false" site="SIMULCAST" order="1">
+    <alias_list_name>PORT OF SEATTLE</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="400" source_type="TUNER_MULTIPLE_FREQUENCIES">
       <frequency>851662500</frequency>
       <frequency>852337500</frequency>
       <frequency>852387500</frequency>
       <frequency>854437500</frequency>
+      <frequency>851262500</frequency>
+      <frequency>851312500</frequency>
+      <frequency>851562500</frequency>
+      <frequency>854262500</frequency>
+      <frequency>854312500</frequency>
+      <frequency>854662500</frequency>
     </source_configuration>
     <aux_decode_configuration/>
-    <decode_configuration type="decodeConfigP25Phase1" modulation="C4FM" traffic_channel_pool_size="3" ignore_data_calls="true"/>
+    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" ignore_data_calls="true" traffic_channel_pool_size="20" xmlns:wstxns18="http://www.w3.org/2001/XMLSchema-instance" wstxns18:jmbeAGC="true" wstxns18:jmbeLegacyToneLevels="false" wstxns18:jmbeToneGain="1.0" wstxns18:jmbeNoiseGain="0.05"/>
     <record_configuration/>
   </channel>
-  <channel system="PSERN" enabled="false" site="025" order="1" name="SEATTLE / EASTSIDE">
-    <alias_list_name>PSERN</alias_list_name>
-    <event_log_configuration>
-      <logger>CALL_EVENT</logger>
-      <logger>DECODED_MESSAGE</logger>
-      <logger>TRAFFIC_CALL_EVENT</logger>
-      <logger>TRAFFIC_DECODED_MESSAGE</logger>
-    </event_log_configuration>
-    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="400" source_type="TUNER_MULTIPLE_FREQUENCIES">
-      <frequency>854287500</frequency>
-      <frequency>851887500</frequency>
-      <frequency>852862500</frequency>
-      <frequency>853825000</frequency>
+  <channel system="TRBOWEST" enabled="false" site="COLUMBIA" order="1">
+    <alias_list_name>TRBOWEST</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="200" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>454206250</frequency>
+      <frequency>454018750</frequency>
+      <frequency>454106250</frequency>
+      <frequency>454543750</frequency>
     </source_configuration>
     <aux_decode_configuration/>
-    <decode_configuration type="decodeConfigP25Phase1" modulation="CQPSK" traffic_channel_pool_size="3" ignore_data_calls="false"/>
+    <decode_configuration type="decodeConfigDMR" ignore_data_calls="true" ignore_crc="false" use_compressed_talkgroups="false" traffic_channel_pool_size="20" xmlns:wstxns19="http://www.w3.org/2001/XMLSchema-instance" wstxns19:jmbeAGC="true" wstxns19:jmbeLegacyToneLevels="false" wstxns19:jmbeToneGain="1.0" wstxns19:jmbeNoiseGain="0.05">
+      <timeslot lsn="402" downlink="454018750" uplink="0"/>
+      <timeslot lsn="409" downlink="454106250" uplink="0"/>
+      <timeslot lsn="417" downlink="454206250" uplink="0"/>
+      <timeslot lsn="444" downlink="454543750" uplink="0"/>
+    </decode_configuration>
+    <record_configuration/>
+  </channel>
+  <channel system="TRBOWEST 2" enabled="false" site="COLUMBIA TWR" order="1">
+    <alias_list_name>TRBOWEST 2</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="200" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>454018750</frequency>
+      <frequency>454206250</frequency>
+      <frequency>454543750</frequency>
+      <frequency>454106250</frequency>
+      <frequency>464975000</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigDMR" ignore_data_calls="true" ignore_crc="false" use_compressed_talkgroups="false" traffic_channel_pool_size="20" xmlns:wstxns20="http://www.w3.org/2001/XMLSchema-instance" wstxns20:jmbeAGC="true" wstxns20:jmbeLegacyToneLevels="false" wstxns20:jmbeToneGain="1.0" wstxns20:jmbeNoiseGain="0.05">
+      <timeslot lsn="1" downlink="454018750" uplink="0"/>
+      <timeslot lsn="2" downlink="454206250" uplink="0"/>
+      <timeslot lsn="3" downlink="454543750" uplink="0"/>
+      <timeslot lsn="4" downlink="454106250" uplink="0"/>
+      <timeslot lsn="5" downlink="464975000" uplink="0"/>
+    </decode_configuration>
+    <record_configuration/>
+  </channel>
+  <channel system="WIZTRONICS 1" enabled="false" site="BALDI" order="1">
+    <alias_list_name>WIZTRONICS 1</alias_list_name>
+    <event_log_configuration/>
+    <source_configuration type="sourceConfigTunerMultipleFrequency" frequency_rotation_delay="200" source_type="TUNER_MULTIPLE_FREQUENCIES">
+      <frequency>451984375</frequency>
+      <frequency>452509375</frequency>
+      <frequency>454043750</frequency>
+      <frequency>462537500</frequency>
+      <frequency>462737500</frequency>
+    </source_configuration>
+    <aux_decode_configuration/>
+    <decode_configuration type="decodeConfigNXDN" charset="UTF8" mode="M4800" ignore_data_calls="false" ignore_encrypted_calls="false" traffic_channel_pool_size="20" xmlns:wstxns21="http://www.w3.org/2001/XMLSchema-instance" wstxns21:jmbeAGC="true" wstxns21:jmbeLegacyToneLevels="false" wstxns21:jmbeToneGain="1.0" wstxns21:jmbeNoiseGain="0.05">
+      <channelMap channel="282" downlink="452509375" uplink="0"/>
+      <channelMap channel="326" downlink="452509375" uplink="0"/>
+      <channelMap channel="342" downlink="454043750" uplink="0"/>
+      <channelMap channel="428" downlink="462537500" uplink="0"/>
+      <channelMap channel="429" downlink="462737500" uplink="0"/>
+    </decode_configuration>
     <record_configuration/>
   </channel>
 </playlist>
